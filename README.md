@@ -7,9 +7,7 @@
 </p>
 <br/>
 
-✎ Currently designing ***Dumpem***, a **high-speed** desktop **sticky notes** app
-
-▥ Recently published ***[RGBAST](https://www.rgbast.com/)***, a web app for **color palette versioning** and **generation** (unique **Bast Score**© and **3D color picker** included!!!)
+▥ Currently Maintaining ***[RGBAST](https://www.rgbast.com/)***, a web app for **color palette versioning** and **collaboration** (unique **Bast Index**© and **3D RGB color picker** included!!!)
 
 <br/> 
 <br/> 
