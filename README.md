@@ -7,7 +7,7 @@
 </p>
 <br/>
 
-▥ Currently Maintaining ***[RGBAST](https://www.rgbast.com/)***, a web app for **color palette versioning** and **collaboration** (unique **Bast Index**© and **3D RGB color picker** included!!!)
+▥ Currently maintaining ***[RGBAST](https://www.rgbast.com/)***, a web app for **color palette versioning** and **collaboration** (unique **Bast Index**© and **3D RGB color picker** included!!!)
 
 <br/> 
 <br/> 
